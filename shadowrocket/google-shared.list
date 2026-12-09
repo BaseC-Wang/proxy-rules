@@ -1,5 +1,5 @@
 # NAME: Google Shared
-# UPDATED: 2026-11-26
+# UPDATED: 2026-12-09
 #
 # Load once for Google APIs, Google One billing, account sign-in, storage
 # and static assets. Place product-specific rules before this list.
@@ -9,17 +9,18 @@
 # https://code.claude.com/docs/en/corporate-proxy
 # https://antigravity.google/download
 #
+# DOMAIN-SUFFIX: 9
 # DOMAIN-KEYWORD: 2
-# TOTAL: 2
+# TOTAL: 11
 
-DOMAIN-KEYWORD,google
-DOMAIN-KEYWORD,gstatic
+DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,goog
 DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt3.com
-DOMAIN-SUFFIX,appspot.com
-DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,gstatic
